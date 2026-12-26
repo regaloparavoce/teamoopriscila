@@ -1,0 +1,280 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trátame suavemente</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400&family=Cormorant+Garamond:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            background:
+                radial-gradient(ellipse at 50% 20%, #172b46 0%, transparent 55%),
+                linear-gradient(145deg, #080e19, #101d30, #080d17);
+            color: #e1eaf5;
+            font-family: 'Cormorant Garamond', serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 35px 20px;
+        }
+
+        .contenedor {
+            width: 100%;
+            max-width: 480px;
+            text-align: center;
+        }
+
+        .encabezado {
+            font-size: 13px;
+            letter-spacing: 5px;
+            color: #829bb9;
+            margin-bottom: 35px;
+        }
+
+        .portada {
+            background:
+                linear-gradient(145deg, #203b5b, #14283f, #0d192a);
+            border: 1px solid rgba(160, 190, 220, 0.35);
+            padding: 35px 20px;
+            box-shadow:
+                0 15px 50px rgba(0, 0, 0, 0.5),
+                0 0 35px rgba(55, 105, 160, 0.12);
+        }
+
+        .artista {
+            font-size: 13px;
+            letter-spacing: 4px;
+            color: #a8bfd8;
+        }
+
+        h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 34px;
+            font-weight: 400;
+            margin: 15px 0 5px;
+            color: #e4edf8;
+        }
+
+        .subtitulo {
+            font-size: 17px;
+            font-style: italic;
+            color: #a9bdd3;
+        }
+
+        .vinilo-contenedor {
+            display: flex;
+            justify-content: center;
+            margin: 35px auto;
+        }
+
+        .vinilo {
+            width: 235px;
+            height: 235px;
+            border-radius: 50%;
+            background:
+                repeating-radial-gradient(
+                    circle,
+                    #080c13 0px,
+                    #1b2738 2px,
+                    #080c13 4px,
+                    #202f43 6px
+                );
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            box-shadow:
+                0 8px 30px rgba(0, 0, 0, 0.65),
+                0 0 25px rgba(91, 139, 190, 0.15);
+            position: relative;
+        }
+
+        .vinilo::after {
+            content: "";
+            position: absolute;
+            width: 9px;
+            height: 9px;
+            background: #d5e2f1;
+            border-radius: 50%;
+            z-index: 2;
+        }
+
+        .etiqueta {
+            width: 88px;
+            height: 88px;
+            border-radius: 50%;
+            background: linear-gradient(145deg, #54799e, #294766);
+            border: 3px solid #91abc7;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            color: #e6eff8;
+            z-index: 1;
+            box-shadow: 0 0 15px rgba(140, 180, 220, 0.2);
+        }
+
+        .etiqueta span:first-child {
+            font-size: 10px;
+            letter-spacing: 2px;
+        }
+
+        .etiqueta span:last-child {
+            font-size: 13px;
+            margin-top: 4px;
+        }
+
+        .girando {
+            animation: girar 4s linear infinite;
+        }
+
+        @keyframes girar {
+            from {
+                transform: rotate(0deg);
+            }
+            to {
+                transform: rotate(360deg);
+            }
+        }
+
+        .boton {
+            background: linear-gradient(135deg, #294968, #1b3450);
+            border: 1px solid #7897b8;
+            color: #edf4fc;
+            padding: 13px 35px;
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 19px;
+            letter-spacing: 2px;
+            cursor: pointer;
+            transition: 0.3s;
+            box-shadow: 0 0 15px rgba(100, 150, 200, 0.12);
+        }
+
+        .boton:hover {
+            background: linear-gradient(135deg, #3a6087, #294968);
+            transform: scale(1.04);
+            box-shadow: 0 0 25px rgba(100, 150, 200, 0.25);
+        }
+
+        .dedicatoria {
+            margin-top: 45px;
+            font-size: 21px;
+            line-height: 1.7;
+            color: #b3c5d9;
+            font-style: italic;
+        }
+
+        .final {
+            margin-top: 35px;
+            font-size: 13px;
+            letter-spacing: 3px;
+            color: #7894b3;
+        }
+
+        @media (max-width: 400px) {
+            .vinilo {
+                width: 205px;
+                height: 205px;
+            }
+
+            h1 {
+                font-size: 29px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <main class="contenedor">
+
+        <div class="encabezado">
+            ______________________________
+        </div>
+
+        <section class="portada">
+
+            <div class="artista">
+                SODA STEREO
+            </div>
+
+            <h1>Trátame suavemente</h1>
+
+            <div class="subtitulo">
+                Gustavo Ceratti
+            </div>
+
+            <div class="vinilo-contenedor">
+                <div class="vinilo" id="vinilo">
+                    <div class="etiqueta">
+                        <span>SODA</span>
+                        <span>STEREO</span>
+                    </div>
+                </div>
+            </div>
+
+            <button class="boton" id="boton">
+                ▶ PLAY
+            </button>
+
+        </section>
+
+        <div class="dedicatoria">
+            Ojalá alguna noche poder escucharla juntos 
+            
+            (Cuando me quieras ver ajajaja lcdtm)
+        </div>
+
+        <div class="final">
+            ♡
+        </div>
+
+    </main>
+
+    <audio id="musica" preload="auto">
+        <source src="./tratame.mp3" type="audio/mpeg">
+    </audio>
+
+    <script>
+        const musica = document.getElementById("musica");
+        const vinilo = document.getElementById("vinilo");
+        const boton = document.getElementById("boton");
+
+        boton.addEventListener("click", async function() {
+
+            if (musica.paused) {
+                try {
+                    await musica.play();
+                    vinilo.classList.add("girando");
+                    boton.textContent = "Ⅱ PAUSE";
+                } catch (error) {
+                    boton.textContent = "▶ PLAY";
+                }
+            } else {
+                musica.pause();
+                vinilo.classList.remove("girando");
+                boton.textContent = "▶ PLAY";
+            }
+
+        });
+
+        musica.addEventListener("ended", function() {
+            vinilo.classList.remove("girando");
+            boton.textContent = "♡ reproducir ♡";
+        });
+    </script>
+
+</body>
+
+</html>
